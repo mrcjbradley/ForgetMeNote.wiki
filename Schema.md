@@ -1,6 +1,6 @@
 _tentative columns italicized_
 
-\*foreign keys
+\** foreign keys
 
 ## Users
 
@@ -11,6 +11,7 @@ name|string|null:false
 email|string|null:false, uniq (indexed)
 created_at|	datetime| null:false
 updated_at|	datetime| null:false
+default_notebook_id|integer|null:false, default to 'your first notebook' id
 password_digest|string|null:false
 session_token|string|null:false, uniq (indexed)
 _image_url_|_string_|_defaults to generic img_|
@@ -22,6 +23,7 @@ _image_url_|_string_|_defaults to generic img_|
 * `has_many :notebooks, foreign_key:author_id`
 * `has_many :tags, foreign_key:author_id`
 * `has_many :reminders`
+* `belongs_to :default_notebook, className: :Notebook`
 
 
 ## Notes
@@ -38,11 +40,11 @@ updated_at|	datetime| null:false
 _deleted_at_|	_datetime_| _framework for trash folder_
 _fav_|_boolean_|_null:false, defaults to false_
 _size_|_integer_|_null:false, defaults to empty note size_
-_url_|_string_|_null:false_
+<del>_url_</del>|<del>_string_</del>|<del>_null:false_</del>
 
 * `belongs_to :author, foreign_key: :author_id, class_name:User `
 * `belongs_to :notebook`
-* `has_many :reminders`
+* `has_one :reminder`
 * `has_many :taggings`
 * `has_many :tags, through: taggings`
 
@@ -56,9 +58,11 @@ title|string|defaults to "untitled"
 \*author_id|integer|null:false
 created_at|	datetime| null:false
 updated_at|	datetime| null:false
+_fav_|_boolean_|_null:false, defaults to false_
 
 * `belongs_to :author, foreign_key: :author_id, class_name:User `
 * `has_many :notes`
+
 
 ## Tags
 
@@ -69,6 +73,7 @@ title|string|defaults to "untitled"
 \*author_id|integer|null:false
 created_at|	datetime| null:false
 updated_at|	datetime| null:false
+_fav_|_boolean_|_null:false, defaults to false_
 
 * `belongs_to :author, foreign_key: :author_id, class_name:User `
 * `has_many :taggings`
