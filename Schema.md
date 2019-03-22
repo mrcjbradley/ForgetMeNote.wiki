@@ -7,7 +7,6 @@ _tentative columns italicized_
 Column|Type|Details
 -|-|-
 id|integer|null:false (primary key)
-name|string|null:false
 email|string|null:false, uniq (indexed)
 created_at|	datetime| null:false
 updated_at|	datetime| null:false
@@ -33,20 +32,20 @@ Column|Type|Details
 id|integer|null:false (primary key)
 title|string|defaults to "untitled"
 content|text|null:false, defaults to ""
-\*author_id|integer|null:false
 \*notebook_id|integer|null:false
 created_at|	datetime| null:false
 updated_at|	datetime| null:false
 _deleted_at_|	_datetime_| _framework for trash folder_
 _fav_|_boolean_|_null:false, defaults to false_
 _size_|_integer_|_null:false, defaults to empty note size_
-<del>_url_</del>|<del>_string_</del>|<del>_null:false_</del>
 
-* `belongs_to :author, foreign_key: :author_id, class_name:User `
+
 * `belongs_to :notebook`
 * `has_one :reminder`
 * `has_many :taggings`
 * `has_many :tags, through: taggings`
+* `has_one :author, through: :notebook `
+
 
 
 ## Notebooks
@@ -70,7 +69,6 @@ Column|Type|Details
 -|-|-
 id|integer|null:false (primary key)
 title|string|defaults to "untitled"
-\*author_id|integer|null:false
 created_at|	datetime| null:false
 updated_at|	datetime| null:false
 _fav_|_boolean_|_null:false, defaults to false_
