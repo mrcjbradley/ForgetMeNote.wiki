@@ -37,7 +37,7 @@ created_at|	datetime| null:false
 updated_at|	datetime| null:false
 _deleted_at_|	_datetime_| _framework for trash folder_
 _fav_|_boolean_|_null:false, defaults to false_
-_size_|_integer_|_null:false, defaults to empty note size_
+<!--_size_|_integer_|_null:false, defaults to empty note size_-->
 
 
 * `belongs_to :notebook`

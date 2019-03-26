@@ -9,7 +9,7 @@
 * `POST /api/session` — login
 * `DELETE /api/session` — logout
 ### notes
-* `GET /api/notes` — returns all notes with any filters passed in through url params applied 
+* `GET /api/notes` — returns all notes with any filters passed in through url params applied (fetches tags associated with user's notes)
 * `GET /api/notes/:id` — returns a note
 * `POST /api/notes` — creates a note
 * `PATCH /api/notes/:id` – edits a note
@@ -21,8 +21,6 @@
 * `PATCH /api/notebooks/:id` – edits a notebook
 * `DELETE /api/notebooks/:id` — deletes a notebook
 ### tags
-* `GET /api/tags` — returns all tags 
-* `GET /api/tags/:id` — returns a tag
 * `POST /api/tags` — creates a tag
 * `PATCH /api/tags/:id` – edits a tag
 * `DELETE /api/tags/:id` — deletes a tag
