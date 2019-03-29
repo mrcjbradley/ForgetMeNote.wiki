@@ -116,8 +116,7 @@
 	session: {
 		current_user: {
 			id: 1,
-			name: 'Hamlet Prince O\'Denmark',
-			email: 'alas-pooryorik@infi.net.jest'
+			email: 'alas-pooryorik@infi.net.jest',
 			image_url: 'https://i.ytimg.com/vi/mcPDuvJdK2g/hqdefault.jpg'
 		},
 		defaultNotebookId: 1,

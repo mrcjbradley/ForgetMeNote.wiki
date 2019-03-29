@@ -31,8 +31,8 @@ _Front end routes pointing to the `<Home />` component and its subcomponents wil
 ## All Components
 * `<Root />`
    * `<App />`
+      * `<SessionForm />` <!-- Connected with appropriate props for login vs. register -->
       * `<Splash />`
-         * `<SessionForm />` <!-- Connected with appropriate props for login vs. register -->
          * `<SplashNav />`
             * `<SplashNavItem />`
             * `<SplashNavSubItem />`
