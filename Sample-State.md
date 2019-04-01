@@ -118,8 +118,9 @@
 			id: 1,
 			email: 'alas-pooryorik@infi.net.jest',
 			image_url: 'https://i.ytimg.com/vi/mcPDuvJdK2g/hqdefault.jpg'
+			defaultNotebookId: 1,
+			note_sort_order: "Title: A to Z"
 		},
-		defaultNotebookId: 1,
 		// recentNotes: [1,2, ...] // maybe
 		
 	},
